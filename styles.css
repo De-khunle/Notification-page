@@ -1,0 +1,290 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+html {
+    font-size: 62.5%;
+}
+ 
+body {
+    font-family: sans-serif;
+    font-size: 1.8rem;
+    color: rgb(76, 52, 52);
+    padding: 0 1.5rem; /* side padding on small screens */
+}
+ 
+.container {
+    margin: 5rem auto 3rem;
+    max-width: 100rem;
+    background: #f5f8f8;
+    border-radius: 2rem;
+    width: 100%;
+}
+ 
+.spacing {
+    padding: 4rem 4rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;         /* wraps on very small screens */
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+ 
+.sp {
+    padding: 0 4rem 2rem;
+}
+ 
+.heading-flex {
+    display: flex;
+    align-items: center;
+}
+ 
+.notis-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+ 
+.notis-heading h1 {
+    font-size: 3rem;
+    white-space: nowrap;     /* keeps "Notifications" on one line */
+}
+ 
+.badge {
+    background: #0b3a6f;
+    color: white;
+    width: 4rem;
+    height: 3.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    font-size: 2.4rem;
+    font-weight: 200;
+    flex-shrink: 0;
+}
+ 
+.mark {
+    cursor: pointer;
+    white-space: nowrap;     /* keeps "Mark all as read" on one line */
+}
+ 
+.mark p:hover {
+    color: blue;
+    transition: 0.35s;
+}
+ 
+/* ── Notification rows ── */
+.message-flex {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+    background: rgb(231, 242, 247);
+    border-radius: 1rem;
+    padding: 2rem;
+}
+ 
+.message-flex img {
+    width: 4.5rem;
+    height: 4.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+ 
+.message-flex > div {
+    flex: 1;
+    min-width: 0;           /* prevents overflow on small screens */
+}
+ 
+/* ── Typography ── */
+.bold {
+    font-weight: bold;
+    color: black;
+}
+ 
+.bold:hover {
+    color: blue;
+    transition: 0.35s;
+}
+ 
+.semi-bold {
+    font-weight: 550;
+    color: rgb(102 96 96);
+}
+ 
+.semi-bold:hover {
+    color: blue;
+    transition: 0.35s;
+}
+ 
+.blue {
+    color: blue;
+}
+ 
+.p-time {
+    font-size: 1.4rem;
+    font-weight: 100;
+    margin-top: 0.4rem;
+}
+ 
+/* ── Red unread dot ── */
+.red-dot {
+    width: 1rem;
+    display: inline-block;
+    border-radius: 5px;
+    background: red;
+    height: 1rem;
+    margin-left: 0.5rem;
+}
+ 
+/* ── Private message card ── */
+.message-card {
+    display: block;
+    width: 100%;
+}
+ 
+.textarea {
+    display: block;
+    width: 100%;
+    padding: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1.5rem;
+    line-height: 1.6;
+    background: #f5f8f8;
+    resize: none;
+    outline: none;
+    box-sizing: border-box;
+    margin: 1rem 0 0;
+    word-break: break-word; /* prevents text overflow */
+}
+ 
+.textarea:hover {
+    background: rgb(198, 223, 235);
+    transition: 0.35s;
+}
+ 
+/* ── Misc ── */
+.start {
+    align-self: flex-start;
+}
+ 
+.bg-color {
+    background: #f5f8f8;
+}
+ 
+.chess-img {
+    border-radius: 0.5rem !important;
+    width: 4.5rem !important;
+    height: 4.5rem !important;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+ 
+/* ════════════════════════════════════════
+   RESPONSIVE BREAKPOINTS
+════════════════════════════════════════ */
+ 
+/* Tablet – 768px and below */
+@media (max-width: 768px) {
+    html {
+        font-size: 56%;     /* scales down the whole rem base */
+    }
+ 
+    .container {
+        margin: 3rem auto 2rem;
+        border-radius: 1.5rem;
+    }
+ 
+    .spacing {
+        padding: 3rem 2.5rem 1.5rem;
+    }
+ 
+    .sp {
+        padding: 0 2.5rem 2rem;
+    }
+ 
+    .notis-heading h1 {
+        font-size: 2.6rem;
+    }
+    .message-flex img {
+        align-self: start;
+    }
+ 
+}
+ 
+/* Large mobile – 480px and below */
+@media (max-width: 480px) {
+    html {
+        font-size: 50%;
+    }
+ 
+    body {
+        padding: 0 1rem;
+    }
+ 
+    .container {
+        margin: 2rem auto 2rem;
+        border-radius: 1.2rem;
+    }
+ 
+    .spacing {
+        padding: 2.5rem 2rem 1rem;
+        gap: 0.8rem;
+    }
+ 
+    .sp {
+        padding: 0 2rem 2rem;
+    }
+ 
+    .notis-heading h1 {
+        font-size: 2.2rem;
+    }
+ 
+    .badge {
+        width: 3.2rem;
+        height: 2.8rem;
+        font-size: 2rem;
+    }
+ 
+    .message-flex {
+        padding: 1.5rem;
+        gap: 1.2rem;
+    }
+ 
+    .message-flex img {
+        width: 3.8rem;
+        height: 3.8rem;
+    }
+ 
+    .chess-img {
+        width: 3.8rem !important;
+        height: 3.8rem !important;
+    }
+}
+ 
+/* Small mobile – 360px and below */
+@media (max-width: 360px) {
+    html {
+        font-size: 44%;
+    }
+ 
+    .spacing {
+        padding: 2rem 1.5rem 1rem;
+    }
+ 
+    .sp {
+        padding: 0 1.5rem 1.5rem;
+    }
+ 
+    .message-flex {
+        padding: 1.2rem 1rem;
+        gap: 1rem;
+    }
+}
